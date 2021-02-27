@@ -2,6 +2,7 @@
 ![KTM Wallpaper black shadow software](https://play-lh.googleusercontent.com/kWD6H_o2D6bBQ_YNMr5hI4U0M3uFJ8YU3C-fHhrQq7Og00KL6eyYjr5OAGO1siEaArse=s360)
 
 ![KTM Wallpaper black shadow software](https://play-lh.googleusercontent.com/0ZCvrZaWPSgBCw8R9nyASIOjnRni89wid2a69EBXbwUmnQKZY0EnIfkmbkbHFtSr6Q=w1440-h620)![KTM Wallpaper black shadow software](https://play-lh.googleusercontent.com/Dhy8Gj0d-gw90emzhuEPDGkOxQzTXY1Gj-2e_lWrFeMscFzWYy5Kgb0VSKW-KLpqLQ=w1440-h620)
+![KTM Wallpaper black shadow software](https://play-lh.googleusercontent.com/MRr4YezMGuImMdPtuJ6NHBqbRstzMxnWQ2AuHxLCH6p2EM_t7wq_yYu-QIqK4VJeN2pg=w1440-h620)![KTM Wallpaper black shadow software](https://play-lh.googleusercontent.com/lMrbJS9bDTLeu4T4yAUqFOBabsOnAXs_r3-bbv9-ZOsmk_IQpsi4HmXdcNP1vYlasvo=w1440-h620)
 
 * Current Version: 1.2.0,
 * Requires Android 7.0 and up,
