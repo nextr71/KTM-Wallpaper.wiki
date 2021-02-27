@@ -21,7 +21,7 @@
 
 ![KTM Wallpaper black shadow software](https://play-lh.googleusercontent.com/MRr4YezMGuImMdPtuJ6NHBqbRstzMxnWQ2AuHxLCH6p2EM_t7wq_yYu-QIqK4VJeN2pg=w1440-h620)![KTM Wallpaper black shadow software](https://play-lh.googleusercontent.com/lMrbJS9bDTLeu4T4yAUqFOBabsOnAXs_r3-bbv9-ZOsmk_IQpsi4HmXdcNP1vYlasvo=w1440-h620)
 
-### About APP
+### About APP:
 ### This App is a different collection of all kinds of cool KTM Bike wallpapers. Here are many types of wallpapers. like KTM RC, KTM DUKE, KTM Adventure, and off-road bike, etc. KTM's Every image is awesome and incredible.
 ### If you are looking for the best KTM sports bike wallpaper. you are in absolutely the right place. because our KTM motorcycle wallpapers are beautiful and amazing. Inside our app, you will found a lot of colorful and clear KTM Bike Images.
 
