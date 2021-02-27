@@ -4,7 +4,7 @@
 
 ### Offered By:
 ## **Black Shadow Software**
-https://play.google.com/store/apps/dev?id=7202069216277777644
+### # https://play.google.com/store/apps/dev?id=7202069216277777644
 
 * Current Version: 1.2.0,
 * Requires Android 7.0 and up,
