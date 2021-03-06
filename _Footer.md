@@ -5,4 +5,4 @@
 ## Developer contact: blackshadowsoftwareltd@gmail.com
 
 ***
-If you need any kind of Android App. You can contact me.### __
+### **If you need any kind of Android App. You can contact me.**
