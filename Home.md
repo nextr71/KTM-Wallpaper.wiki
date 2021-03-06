@@ -38,5 +38,5 @@
 
 ### Let's choose your favorite wallpapers and install now our free App and check out the amazing KTM wallpaper. As a result, This is the best KTM Wallpaper App.
 
-### If you want, you can also give your opinion and suggestion in our comments section, and please rate us as our great users.
+
 
