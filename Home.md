@@ -17,7 +17,7 @@
 * Current Version: 1.2.0,
 * Requires Android 7.0 and up,
 * App size: 8 - 25MB,
-* Last Updated February 8, 2021,
+* Last Updated March 30, 2021,
 ### App link: https://play.google.com/store/apps/details?id=com.blackshadowsoftware.ktmwallpaper
 
 ***
